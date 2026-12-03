@@ -97,19 +97,19 @@
       .option{padding:14px 13px;min-height:52px}
       .actions{display:grid;grid-template-columns:1fr}button{width:100%;padding:15px 18px}
     }
-  </style>
+  fieldset.field{border:0;padding:0;min-width:0;margin:22px 0}fieldset legend{padding:0}.option small{display:block;color:#666;font-size:13px}.option input,.consent input{appearance:none;-webkit-appearance:none;width:20px;height:20px;flex:0 0 20px;border:1.5px solid #777;border-radius:50%;margin:3px 0 0;display:grid;place-content:center;background:#fff;cursor:pointer}.option input:checked,.consent input:checked{border-color:#222}.option input:checked::after,.consent input:checked::after{content:"";width:9px;height:5px;border-left:2px solid #222;border-bottom:2px solid #222;transform:rotate(-45deg) translateY(-1px)}input:focus-visible{outline:2px solid #555;outline-offset:3px}.option:has(input:checked){border-color:#777}.hero,.card{background:#fff}body{background:#f5f5f5}body::before{display:none}:root{--accent:#555;--accent-soft:#eee;--line:#ddd;--line-dark:#bbb;--muted:#666;--soft-ink:#555}.required{color:#444}[hidden]{display:none!important}h2{margin:30px 0 12px}</style>
 </head>
 <body>
   <main class="shell">
     <div class="brand-bar">
-      <div class="brand-mark">HANA SCENT ARTIST｜H.FUGUE ATELIER</div>
+      <div class="brand-mark">HANA SCENT ARTIST｜HINENI PERFUMARY LAB</div>
       <div>Course Intake Form</div>
     </div>
 
     <section class="hero">
       <div class="eyebrow">Course Intake</div>
-      <h1>課前問卷</h1>
-      <p class="hero-subtitle">調香經驗、香氣偏好與學習目標，作為課堂解析、學習紀錄與後續課程建議使用。</p>
+      <h1>調香學習與香氛事業發展問卷</h1>
+      <p class="hero-subtitle">每位學員走進調香世界的原因都不同。<br><br>有人希望探索氣味、培養藝術美感，有人想培養專業技能，也有人正在思考香氛商品開發、品牌經營或未來的創業方向。<br><br>透過這份問卷，我們希望了解您的學習背景、感官偏好、課程期待與未來發展方向，作為課程準備及教學引導的參考。</p>
       <div class="hero-meta">
         <span class="pill">課前問卷</span>
         <span class="pill">香氣偏好</span>
@@ -119,90 +119,27 @@
 
     <form id="intakeForm">
       <section class="card">
+<div class="field"><label class="label" for="studentName">姓名 <span class="required">*</span></label><input id="studentName" type="text" maxlength="50" placeholder="請填寫姓名" required /></div>
+<h2>01｜學習背景</h2>
+<fieldset class="field"><legend class="label">1. 您此次報名的課程為何？</legend><p class="hint">單選。</p><div class="option-grid"><label class="option"><input type="radio" name="course" value="氣味藝術序曲" required/><span>氣味藝術序曲</span></label><label class="option"><input type="radio" name="course" value="KPIA 大韓調香師課程" required/><span>KPIA 大韓調香師課程</span></label></div></fieldset>
+<fieldset class="field"><legend class="label">2. 您之前上過哪些調香相關課程？</legend><p class="hint">可複選。</p><div class="option-grid"><label class="option"><input type="checkbox" name="courses" value="沒有上過，第一次接觸" /><span>沒有上過，第一次接觸</span></label><label class="option"><input type="checkbox" name="courses" value="香水體驗課程" /><span>香水體驗課程</span></label><label class="option"><input type="checkbox" name="courses" value="蠟燭／擴香／香氛噴霧課程" /><span>蠟燭／擴香／香氛噴霧課程</span></label><label class="option"><input type="checkbox" name="courses" value="調香師證書課程" /><span>調香師證書課程</span></label><label class="option"><input type="checkbox" name="courses" value="天然精油／芳療課程" /><span>天然精油／芳療課程</span></label><label class="option"><input type="checkbox" name="courses" value="品牌香氛／商業調香課程" /><span>品牌香氛／商業調香課程</span></label></div><div id="certificateDetails" hidden style="margin-top:10px"><label class="label" for="certificate">請填寫證書名稱（必填）</label><input id="certificate" type="text" maxlength="100" placeholder="如有多張證書，可一併填寫"/></div><input style="margin-top:10px" id="coursesOther" type="text" maxlength="120" placeholder="其他課程，可自行填寫"/></fieldset>
+<fieldset class="field"><legend class="label">3. 您此次參與課程的主要原因為何？</legend><p class="hint">可複選。</p><div class="option-grid"><label class="option"><input type="checkbox" name="purpose" value="個人興趣與氣味探索" /><span>個人興趣與氣味探索</span></label><label class="option"><input type="checkbox" name="purpose" value="藝術美感與跨領域學習" /><span>藝術美感與跨領域學習</span></label><label class="option"><input type="checkbox" name="purpose" value="培養專業調香能力" /><span>培養專業調香能力</span></label><label class="option"><input type="checkbox" name="purpose" value="取得專業證照" /><span>取得專業證照</span></label><label class="option"><input type="checkbox" name="purpose" value="香氛商品開發" /><span>香氛商品開發</span></label><label class="option"><input type="checkbox" name="purpose" value="品牌經營與創業" /><span>品牌經營與創業</span></label><label class="option"><input type="checkbox" name="purpose" value="其他" /><span>其他</span></label></div><input style="margin-top:10px" id="purposeOther" type="text" maxlength="120" placeholder="其他，請說明"/></fieldset>
+<h2>02｜感官偏好與學習期待</h2>
+<fieldset class="field"><legend class="label">4. 哪些氣味感受最能吸引您？</legend><p class="hint">可複選。</p><div class="option-grid"><label class="option"><input type="checkbox" name="preferredFamily" value="清透・明亮" /><span><strong>清透・明亮</strong><small>晨光、清風、新鮮柑橘</small></span></label><label class="option"><input type="checkbox" name="preferredFamily" value="柔和・細膩" /><span><strong>柔和・細膩</strong><small>花瓣、柔軟織物、淡雅花香</small></span></label><label class="option"><input type="checkbox" name="preferredFamily" value="清新・自然" /><span><strong>清新・自然</strong><small>青草、綠葉、雨後植物</small></span></label><label class="option"><input type="checkbox" name="preferredFamily" value="溫暖・包覆" /><span><strong>溫暖・包覆</strong><small>暖陽、木材、柔和辛香</small></span></label><label class="option"><input type="checkbox" name="preferredFamily" value="沉靜・內斂" /><span><strong>沉靜・內斂</strong><small>茶葉、森林、書頁</small></span></label><label class="option"><input type="checkbox" name="preferredFamily" value="甜美・愉悅" /><span><strong>甜美・愉悅</strong><small>成熟果實、香草、烘焙香氣</small></span></label><label class="option"><input type="checkbox" name="preferredFamily" value="深邃・神祕" /><span><strong>深邃・神祕</strong><small>樹脂、煙燻、皮革</small></span></label><label class="option"><input type="checkbox" name="preferredFamily" value="純淨・舒適" /><span><strong>純淨・舒適</strong><small>潔淨棉布、皂香、乾淨空氣</small></span></label><label class="option"><input type="checkbox" name="preferredFamily" value="冷冽・疏離" /><span><strong>冷冽・疏離</strong><small>礦石、霧氣、冷空氣</small></span></label><label class="option"><input type="checkbox" name="preferredFamily" value="獨特・非典型" /><span><strong>獨特・非典型</strong><small>墨水、金屬、土壤</small></span></label></div><input style="margin-top:10px" id="scentOther" type="text" maxlength="120" placeholder="其他喜歡的氣味感受"/></fieldset>
+<div class="field"><label class="label" for="favoritePerfume">5. 是否有讓您印象深刻的香水、品牌或氣味？</label><textarea id="favoritePerfume" maxlength="1000" placeholder="可以是一款香水、一個空間，或生活中的某段氣味記憶。"></textarea></div>
+<fieldset class="field"><legend class="label">6. 您希望透過課程獲得哪些能力？</legend><p class="hint">可複選。</p><div class="option-grid"><label class="option"><input type="checkbox" name="studyFocus" value="提升嗅覺感知與辨識能力" /><span>提升嗅覺感知與辨識能力</span></label><label class="option"><input type="checkbox" name="studyFocus" value="培養藝術美感" /><span>培養藝術美感</span></label><label class="option"><input type="checkbox" name="studyFocus" value="認識香料及原料特性" /><span>認識香料及原料特性</span></label><label class="option"><input type="checkbox" name="studyFocus" value="理解香調與配方結構" /><span>理解香調與配方結構</span></label><label class="option"><input type="checkbox" name="studyFocus" value="建立獨立調香能力" /><span>建立獨立調香能力</span></label><label class="option"><input type="checkbox" name="studyFocus" value="發展個人創作風格" /><span>發展個人創作風格</span></label><label class="option"><input type="checkbox" name="studyFocus" value="了解香氛產業與商品應用" /><span>了解香氛產業與商品應用</span></label><label class="option"><input type="checkbox" name="studyFocus" value="其他" /><span>其他</span></label></div><input style="margin-top:10px" id="skillsOther" type="text" maxlength="120" placeholder="其他，請說明"/></fieldset>
+<h2>03｜未來發展方向</h2>
+<fieldset class="field"><legend class="label">7. 您希望未來如何運用調香能力？</legend><p class="hint">可複選。</p><div class="option-grid"><label class="option"><input type="checkbox" name="direction" value="個人興趣與藝術創作" /><span>個人興趣與藝術創作</span></label><label class="option"><input type="checkbox" name="direction" value="成為獨立調香師" /><span>成為獨立調香師</span></label><label class="option"><input type="checkbox" name="direction" value="成為調香課程講師" /><span>成為調香課程講師</span></label><label class="option"><input type="checkbox" name="direction" value="建立自己的香氛品牌" /><span>建立自己的香氛品牌</span></label><label class="option"><input type="checkbox" name="direction" value="為現有品牌開發香氛商品" /><span>為現有品牌開發香氛商品</span></label><label class="option"><input type="checkbox" name="direction" value="目前以學習為主" /><span>目前以學習為主</span></label></div></fieldset>
+<div id="businessFields" hidden><h2>04｜香氛創業與品牌發展</h2>
+<fieldset class="field"><legend class="label">8. 您目前的香氛創業或品牌發展進度為何？</legend><p class="hint">單選。</p><div class="option-grid"><label class="option"><input type="radio" name="stage" value="有興趣，正在探索方向" /><span>有興趣，正在探索方向</span></label><label class="option"><input type="radio" name="stage" value="已有初步品牌構想" /><span>已有初步品牌構想</span></label><label class="option"><input type="radio" name="stage" value="正在規劃或開發商品" /><span>正在規劃或開發商品</span></label><label class="option"><input type="radio" name="stage" value="已有商品樣品" /><span>已有商品樣品</span></label><label class="option"><input type="radio" name="stage" value="已有商品並開始銷售" /><span>已有商品並開始銷售</span></label><label class="option"><input type="radio" name="stage" value="已有其他事業，希望增加香氛產品線" /><span>已有其他事業，希望增加香氛產品線</span></label></div></fieldset>
+<fieldset class="field"><legend class="label">9. 創業過程中，您希望獲得哪些協助？</legend><p class="hint">可複選。</p><div class="option-grid"><label class="option"><input type="checkbox" name="resources" value="商品製作與代工" /><span>商品製作與代工</span></label><label class="option"><input type="checkbox" name="resources" value="品牌行銷與銷售" /><span>品牌行銷與銷售</span></label><label class="option"><input type="checkbox" name="resources" value="創業夥伴與人才合作" /><span>創業夥伴與人才合作</span></label><label class="option"><input type="checkbox" name="resources" value="商品開發與品牌設計" /><span>商品開發與品牌設計</span></label><label class="option"><input type="checkbox" name="resources" value="創業資金與財務規劃" /><span>創業資金與財務規劃</span></label><label class="option"><input type="checkbox" name="resources" value="原料採購與產業資源" /><span>原料採購與產業資源</span></label><label class="option"><input type="checkbox" name="resources" value="其他" /><span>其他</span></label></div><input style="margin-top:10px" id="resourcesOther" type="text" maxlength="120" placeholder="其他，請說明"/></fieldset></div>
+<div class="field"><label class="label" for="studyMore">其他補充（選填）</label><textarea id="studyMore" maxlength="250" placeholder="其他希望老師了解的事項，可自由填寫。"></textarea></div>
         <div class="field">
-          <label class="label" for="studentName">1. 名字 <span class="required">*</span></label>
-          <input id="studentName" type="text" placeholder="喜歡別人怎麼稱呼你" required />
-        </div>
-
-        <div class="field">
-          <label class="label">2. 性別</label>
-          <div class="option-grid">
-            <label class="option"><input type="radio" name="gender" value="女" />女</label>
-            <label class="option"><input type="radio" name="gender" value="男" />男</label>
-            <label class="option"><input type="radio" name="gender" value="不透露" />不透露</label>
-            <label class="option"><input type="radio" name="gender" value="其他" />其他</label>
-          </div>
-        </div>
-
-        <div class="field">
-          <label class="label">3. 目前上過哪些調香課？</label>
-          <p class="hint">可複選。</p>
-          <div class="option-grid">
-            <label class="option"><input type="checkbox" name="courses" value="沒有上過，第一次接觸" />沒有上過，第一次接觸</label>
-            <label class="option"><input type="checkbox" name="courses" value="香水體驗課" />香水體驗課</label>
-            <label class="option"><input type="checkbox" name="courses" value="蠟燭／擴香／香氛噴霧課" />蠟燭／擴香／香氛噴霧課</label>
-            <label class="option"><input type="checkbox" name="courses" value="調香師證書課程" />調香師證書課程</label>
-            <label class="option"><input type="checkbox" name="courses" value="天然精油／芳療課程" />天然精油／芳療課程</label>
-            <label class="option"><input type="checkbox" name="courses" value="品牌香氛／商業調香課程" />品牌香氛／商業調香課程</label>
-          </div>
-          <div style="margin-top:10px;">
-            <input id="coursesOther" type="text" placeholder="其他課程，可自行填寫" />
-          </div>
-        </div>
-
-        <div class="field">
-          <label class="label">4. 進修方向</label>
-          <p class="hint">可複選。</p>
-          <div class="option-grid">
-            <label class="option"><input type="checkbox" name="purpose" value="興趣學習" />興趣學習</label>
-            <label class="option"><input type="checkbox" name="purpose" value="想增加專業技能" />想增加專業技能</label>
-            <label class="option"><input type="checkbox" name="purpose" value="未來有意創業" />未來有意創業</label>
-            <label class="option"><input type="checkbox" name="purpose" value="已有品牌，希望進一步精進" />已有品牌，希望進一步精進</label>
-          </div>
-        </div>
-
-        <div class="field">
-          <label class="label" for="favoritePerfume">5. 你喜歡的香水名稱或品牌</label>
-          <input id="favoritePerfume" type="text" placeholder="例如：Chanel Chance、Jo Malone 鼠尾草與海鹽、Le Labo Another 13，也可以填沒有特別喜歡的" />
-        </div>
-
-        <div class="field">
-          <label class="label">6. 目前偏好的香調類型</label>
-          <p class="hint">可複選。</p>
-          <div class="option-grid">
-            <label class="option"><input type="checkbox" name="preferredFamily" value="柑橘／清新" />柑橘／清新</label>
-            <label class="option"><input type="checkbox" name="preferredFamily" value="花香" />花香</label>
-            <label class="option"><input type="checkbox" name="preferredFamily" value="果香" />果香</label>
-            <label class="option"><input type="checkbox" name="preferredFamily" value="木質" />木質</label>
-            <label class="option"><input type="checkbox" name="preferredFamily" value="茶感／綠意" />茶感／綠意</label>
-            <label class="option"><input type="checkbox" name="preferredFamily" value="琥珀／東方" />琥珀／東方</label>
-            <label class="option"><input type="checkbox" name="preferredFamily" value="美食／甜感" />美食／甜感</label>
-            <label class="option"><input type="checkbox" name="preferredFamily" value="西普／馥奇／苔蘚" />西普／馥奇／苔蘚</label>
-          </div>
-        </div>
-
-        <div class="field">
-          <label class="label">7. 這次課程中，你最希望深入了解或解決什麼問題？</label>
-          <p class="hint">可複選；也可以在下方補充其他學習需求。</p>
-          <div class="option-grid">
-            <label class="option"><input type="checkbox" name="studyFocus" value="原料辨識" />原料辨識</label>
-            <label class="option"><input type="checkbox" name="studyFocus" value="香氣結構" />香氣結構</label>
-            <label class="option"><input type="checkbox" name="studyFocus" value="配方比例" />配方比例</label>
-            <label class="option"><input type="checkbox" name="studyFocus" value="香氣持久度" />香氣持久度</label>
-            <label class="option"><input type="checkbox" name="studyFocus" value="配方修正" />配方修正</label>
-            <label class="option"><input type="checkbox" name="studyFocus" value="不同載體應用" />不同載體應用</label>
-          </div>
-          <div style="margin-top:10px;">
-            <textarea id="studyMore" placeholder="其他希望了解的內容或想解決的問題，可自由填寫"></textarea>
-          </div>
-        </div>
-
-        <div class="field">
-          <label class="label" for="studentToolsNewsletter">8. 申請學員工具及訂閱《氣味通信》</label>
-          <p class="hint">自由選填，不影響本次課程問卷。勾選後會顯示 Email 欄位；問卷提交成功後，將協助登記氣味通信，並引導您完成學員工具申請。</p>
+          <label class="label" for="studentToolsNewsletter">HANA 氣味通訊</label>
+          <p class="hint">自由選填，不影響課程權益。勾選後會顯示 Email 欄位。</p>
           <label class="option">
             <input id="studentToolsNewsletter" type="checkbox" />
-            <span>我希望申請學員工具，並訂閱《氣味通信》</span>
+            <span>我願意訂閱 HANA 氣味通訊，接收香氛知識、課程資訊、產業消息及相關活動通知。可隨時取消訂閱。</span>
           </label>
           <div id="optInDetails" hidden style="margin-top:12px;">
             <label class="label" for="optInEmail">接收後續聯絡的電子郵件 <span class="required">*</span></label>
@@ -240,7 +177,7 @@
       </div>
       <div class="notice" id="submitNotice" role="status" aria-live="polite">資料送出中。</div>
       <div class="notice" id="optInNext" hidden>
-        <strong>下一步｜申請學員工具</strong>
+        <strong>選擇性服務｜申請學員工具</strong>
         <p>請前往正式學員入口選擇「首次申請」，填寫帳戶資料並完成 Email 驗證。是否開放學員工具，仍由 HANA 依實際上課紀錄審核。</p>
         <p><a href="https://hanascent.com/student-tools/?apply=1">前往學員工具首次申請 →</a></p>
         <p id="newsletterFallback" hidden>如果氣味通信尚未完成訂閱，亦可使用 <a href="https://hanascent.com/member/">氣味通信訂閱頁</a> 再次訂閱。</p>
@@ -302,13 +239,12 @@
     function buildSummary(payload){
       return `【課程資料收集】
 姓名：${payload.name}
-性別：${payload.gender || "未填寫"}
 上過課程：${payload.courses.length ? payload.courses.join("、") : "未填寫"}
 進修方向：${payload.purpose.length ? payload.purpose.join("、") : "未填寫"}
 喜歡的香水名稱或品牌：${payload.favoritePerfume || "未填寫"}
-目前偏好的香調：${payload.preferredFamily.length ? payload.preferredFamily.join("、") : "未填寫"}
+感官偏好：${payload.preferredFamily.length ? payload.preferredFamily.join("、") : "未填寫"}
 本次課程學習需求：${payload.studyMore || "未填寫"}
-學員工具及《氣味通信》：${payload.studentToolsNewsletterOptIn ? "已勾選申請及訂閱意願（待後續確認）" : "未勾選"}${payload.studentToolsNewsletterOptIn ? "\n聯絡 Email：" + payload.studentToolsNewsletterEmail : ""}
+《氣味通信》：${payload.studentToolsNewsletterOptIn ? "已勾選訂閱意願（待後續確認）" : "未勾選"}${payload.studentToolsNewsletterOptIn ? "\n聯絡 Email：" + payload.studentToolsNewsletterEmail : ""}
 
 資料使用同意：${payload.consentText}`;
     }
@@ -327,6 +263,23 @@
       intakeCompleted=true;return {ok:true};
     }
 
+function syncFields(event){
+ const first="沒有上過，第一次接觸";
+ const c=$("input[name='courses']");
+ if(event?.target?.name==="courses"&&event.target.checked){for(const el of c)if(el!==event.target&&(event.target.value===first||el.value===first))el.checked=false;}
+ const isFirst=valuesByName("courses").includes(first);
+ $("#coursesOther").disabled=isFirst;if(isFirst)$("#coursesOther").value="";
+ const cert=valuesByName("courses").includes("調香師證書課程");
+ $("#certificateDetails").hidden=!cert;$("#certificate").required=cert;if(!cert)$("#certificate").value="";
+ const business=valuesByName("direction").some(v=>["成為獨立調香師","成為調香課程講師","建立自己的香氛品牌","為現有品牌開發香氛商品"].includes(v));
+ $("#businessFields").hidden=!business;
+ if(!business){$("input[name='stage'],input[name='resources']").forEach(el=>el.checked=false);$("#resourcesOther").value="";}
+ for(const [name,id] of [["purpose","purposeOther"],["studyFocus","skillsOther"],["resources","resourcesOther"]]){
+ const visible=valuesByName(name).includes("其他")&&(name!=="resources"||business);
+ $("#"+id).hidden=!visible;if(!visible)$("#"+id).value="";
+ }
+}
+$("#intakeForm").addEventListener("change",syncFields);syncFields();
     $("#studentToolsNewsletter").addEventListener("change", event => {
       const checked = event.target.checked;
       $("#optInDetails").hidden = !checked;
@@ -351,20 +304,23 @@
       const coursesOther = $("#coursesOther").value.trim();
       if(coursesOther) courses.push(coursesOther);
 
-      const studyFocus = valuesByName("studyFocus");
-      const studyMore = $("#studyMore").value.trim();
-      if(studyMore) studyFocus.push(studyMore);
+      if($("#certificate").required){const cert=$("#certificate").value.trim();if(!cert){toast("請填寫證書名稱");return;}courses[courses.indexOf("調香師證書課程")]="調香師證書課程："+cert;}
+      const purpose=valuesByName("purpose");if($("#purposeOther").value.trim())purpose.push($("#purposeOther").value.trim());
+      const preferredFamily=valuesByName("preferredFamily");if($("#scentOther").value.trim())preferredFamily.push($("#scentOther").value.trim());
+      const studyFocus=valuesByName("studyFocus");if($("#skillsOther").value.trim())studyFocus.push($("#skillsOther").value.trim());
+      const studyMore=["報名課程："+selectedValue("course"),"希望獲得的能力："+studyFocus.join("、"),"未來方向："+valuesByName("direction").join("、"),...(!$("#businessFields").hidden?["創業進度："+selectedValue("stage"),"創業協助："+[...valuesByName("resources"),$("#resourcesOther").value.trim()].filter(Boolean).join("、")]:[]),"其他補充："+$("#studyMore").value.trim()].join("\n");
+      if(studyMore.length>1000){toast("補充內容過長，請縮短後再送出");return;}
 
       const payload = {
         submittedAt:new Date().toISOString(),
         formType:"course_intake_only",
         name,
-        gender:selectedValue("gender"),
+        gender:"",
         courses,
-        purpose:valuesByName("purpose"),
+        purpose,
         favoritePerfume:$("#favoritePerfume").value.trim(),
-        preferredFamily:valuesByName("preferredFamily"),
-        studyMore:studyFocus.join("、"),
+        preferredFamily,
+        studyMore,
         studentToolsNewsletterOptIn,
         studentToolsNewsletterEmail,
         answers:[],
@@ -403,7 +359,7 @@
         : "尚未核實儲存結果。請保留本頁，稍後用相同資料再按一次送出；不要重填，或聯繫老師確認。";
       if(studentToolsNewsletterOptIn){
         if(subscription.status==="fulfilled" && subscription.value==="subscribed"){
-          message += "《氣味通信》已完成訂閱。請繼續下方學員工具申請步驟。";
+          message += "《氣味通信》已完成訂閱。如有需要，可另行申請學員工具。";
         }else if(subscription.status==="fulfilled" && subscription.value==="already_subscribed"){
           message += "此 Email 已在《氣味通信》訂閱名單中。請繼續下方學員工具申請步驟。";
         }else{
@@ -430,7 +386,7 @@
       if(intakeBusy)return;
       if(intakeAttempt&&!intakeCompleted){toast("請先確認上一筆問卷儲存結果，再重新填寫。");return;}
       intakeAttempt=null;intakeCompleted=false;$("#intakeForm button[type=submit]").disabled=false;
-      $("#intakeForm").reset();
+      $("#intakeForm").reset();syncFields();
       $("#optInDetails").hidden = true;
       $("#optInEmail").required = false;
       $("#optInNext").hidden = true;
