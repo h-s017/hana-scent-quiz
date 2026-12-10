@@ -244,7 +244,7 @@
       const signature=JSON.stringify({...payload,submittedAt:undefined});
       if(intakeAttempt&&intakeAttempt.signature!==signature)throw new Error("pending_submission_changed");
       if(!intakeAttempt)intakeAttempt={signature,payload:{...payload,submissionId:crypto.randomUUID()}};
-      const response=await fetch("https://ihmvziqisputjnjkuhvm.supabase.co/functions/v1/hana-intake",{
+      const response=await fetch("https://ihmvziqisputjnjkuhvm.supabase.co/functions/v1/hana-consultation-intake",{
         method:"POST",headers:{"Content-Type":"application/json"},signal:AbortSignal.timeout(45000),body:JSON.stringify(intakeAttempt.payload)
       });
       const result=await response.json();
